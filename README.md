@@ -9,7 +9,7 @@
 Нужен Node.js 24. Версия для nvm указана в `.nvmrc`: выполните `nvm use`.
 
 ```bash
-npm install
+npm ci           # установка точных версий из package-lock.json
 npm run dev      # режим разработки
 npm test         # тесты бизнес-правил
 npm run lint     # линтер
